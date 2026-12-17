@@ -20,7 +20,7 @@ jobs:
     - name: Archive artifacts
       uses: actions/upload-artifact@v4
       with:
-        name: binaries-MathcadPrime
+        name: MathcadPrime
         path: install_root/MathcadPrime
 'on':
   push:
